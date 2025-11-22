@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffd6e8; /* rosado pastel suave */
+}
+
+/* LOGO */
+.logo-container {
+    padding: 10px;
+    text-align: center;
+    background-color: #ffb3d6; /* rosado más fuerte */
+}
+
+.logo-img {
+    width: 90px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #ff86b8; /* rosado principal */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-top: 4px solid #ff4f9a; /* rosado fuerte */
+}
+
+/* LINKS FOOTER */
+.footer a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ffe3f1; /* rosado clarito */
+    text-decoration: underline;
+}
